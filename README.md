@@ -181,6 +181,7 @@ Free, MIT-licensed, working bots built and maintained by [Viprasol Tech](https:/
 - [Tardis.dev](https://github.com/tardis-dev/tardis-python) — High-resolution historical crypto market data (tick, book, trades).
 - [databento (Python)](https://github.com/databento/databento-python) — Normalised historical and live institutional market data.
 - [findatapy](https://github.com/cuemacro/findatapy) — Unified interface to many market-data sources (Bloomberg, Quandl, ALFRED).
+- [allratestoday (Python)](https://github.com/AllRates-Today/exchange-rates-api) — SDK for real-time and historical mid-market FX rates across 160+ currencies.
 
 ## Technical analysis & indicators
 
