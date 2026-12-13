@@ -181,6 +181,7 @@ Free, MIT-licensed, working bots built and maintained by [Viprasol Tech](https:/
 - [Tardis.dev](https://github.com/tardis-dev/tardis-python) — High-resolution historical crypto market data (tick, book, trades).
 - [databento (Python)](https://github.com/databento/databento-python) — Normalised historical and live institutional market data.
 - [findatapy](https://github.com/cuemacro/findatapy) — Unified interface to many market-data sources (Bloomberg, Quandl, ALFRED).
+- [market-data-sanity-checker](https://github.com/pacocartones/market-data-sanity-checker) — CLI, TypeScript SDK and GitHub Action that checks OHLCV, split, dividend and fundamentals data (Yahoo Finance, Alpha Vantage, CSV/JSON) with 39 rules and a 0-100 score.
 
 ## Technical analysis & indicators
 
