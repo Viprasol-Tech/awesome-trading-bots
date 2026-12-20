@@ -164,6 +164,7 @@ Free, MIT-licensed, working bots built and maintained by [Viprasol Tech](https:/
 - [backtesting.py](https://github.com/kernc/backtesting.py) — Minimal, fast backtesting library with interactive plots.
 - [Zipline (reloaded)](https://github.com/stefan-jansen/zipline-reloaded) — Maintained fork of the classic Pythonic algorithmic-trading library.
 - [bt](https://github.com/pmorissette/bt) — Flexible backtesting for portfolio-based and allocation strategies.
+- [dgbit](https://github.com/cryptuon/dgbit) — Python framework for backtesting crypto strategies with historical Bybit V5 candles or local CSV data.
 - [fastquant](https://github.com/enzoampil/fastquant) — Backtest strategies in a few lines of code, wrapping Backtrader.
 - [Superior Skills](https://github.com/Superior-Trade/superior-skills) — Agent skills for authoring, backtesting, and deploying strategies on Hyperliquid, Lighter, and Polymarket.
 
