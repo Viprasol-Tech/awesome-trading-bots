@@ -173,6 +173,7 @@ Free, MIT-licensed, working bots built and maintained by [Viprasol Tech](https:/
 - [Hummingbot Gateway](https://github.com/hummingbot/gateway) — Standardised gateway/router for DEX and protocol connectivity.
 - [Roq Trading Solutions](https://github.com/roq-trading/roq-api) — Low-latency C++ market-connectivity and order-management API.
 - [barter-rs](https://github.com/barter-rs/barter-rs) — Rust framework for building event-driven live and backtest trading engines.
+- [SwapRoute](https://botshelfvampire.github.io/same-chain/) — Non-custodial swap routing for bots: same-chain swaps via the KyberSwap Aggregator with only a 0.25% SwapRoute fee, cross-chain swaps via Across (0.25% plus the Across bridge fee), and an [MCP server and CLI](https://github.com/BotShelfVampire/swaproute-mcp) that returns unsigned transactions. Measured fees: [fees.json](https://botshelfvampire.github.io/fees.json).
 
 ## Market data & feeds
 
