@@ -205,6 +205,7 @@ Free, MIT-licensed, working bots built and maintained by [Viprasol Tech](https:/
 - [Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) — Portfolio optimisation and quantitative strategic asset allocation.
 - [pyfolio (reloaded)](https://github.com/stefan-jansen/pyfolio-reloaded) — Performance and risk analysis of financial portfolios.
 - [empyrical (reloaded)](https://github.com/stefan-jansen/empyrical-reloaded) — Common financial risk and performance metrics.
+- [crypto-futures-risk-toolkit](https://github.com/hotand7-collab/crypto-futures-risk-toolkit) — Zero-dependency calculators for crypto futures liquidation price, funding fees and risk-based position size, with a Python library, CLI and single-file browser UI.
 
 ## Exchange & broker APIs
 
