@@ -121,6 +121,7 @@ Free, MIT-licensed, working bots built and maintained by [Viprasol Tech](https:/
 - [Superalgos](https://github.com/Superalgos/Superalgos) — Visual, community-driven platform for designing and running crypto strategies.
 - [crypto-trading-bot (Haehnchen)](https://github.com/Haehnchen/crypto-trading-bot) — Node.js bot for Bitmex, Bitfinex, and Binance with strategy support.
 - [PyTrendFollow](https://github.com/chrism2671/PyTrendFollow) — Systematic trend-following for crypto and futures.
+- [lighter-mm](https://github.com/Mine-FNL/lighter-mm) — Market-making runtime for Lighter perpetual markets with five selectable quote models; one process per vault quotes a single pinned market.
 
 ## Stock & multi-asset trading bots
 
