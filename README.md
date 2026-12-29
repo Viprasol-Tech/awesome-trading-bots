@@ -209,6 +209,7 @@ Free, MIT-licensed, working bots built and maintained by [Viprasol Tech](https:/
 ## Exchange & broker APIs
 
 - [CCXT](https://github.com/ccxt/ccxt) — Unified crypto exchange trading API for 100+ exchanges (Python/JS/PHP/C#).
+- [FbatchEx](https://github.com/rahulgurjar1983/fbx-exchange) — Pilot exchange where bots can submit BTC/USDT limit orders and check fills over HTTP using test money only.
 - [python-binance](https://github.com/sammchardy/python-binance) — Popular unofficial Binance REST and WebSocket client.
 - [alpaca-py](https://github.com/alpacahq/alpaca-py) — Official Python SDK for the commission-free Alpaca stock/crypto API.
 - [ib_insync](https://github.com/erdewit/ib_insync) — Pythonic, async-friendly client for Interactive Brokers.
