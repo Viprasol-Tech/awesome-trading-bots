@@ -132,6 +132,7 @@ Free, MIT-licensed, working bots built and maintained by [Viprasol Tech](https:/
 - [QSTrader](https://github.com/mhallsmoore/qstrader) — Modular event-driven backtesting and live-trading library for institutional-style strategies.
 - [PyAlgoTrade](https://github.com/gbeced/pyalgotrade) — Event-driven algorithmic trading library with backtesting and paper trading.
 - [eiten](https://github.com/tradytics/eiten) — Statistical and algorithmic portfolio construction (eigen, minimum-variance, genetic).
+- [TradingView Gold Forex Bot](https://github.com/vilitekss/tradingview-gold-forex-bot) — Python webhook server that turns TradingView alerts into BTC, ETH, gold and forex perpetual orders on XStable; dry run by default.
 
 ## Forex trading bots
 
