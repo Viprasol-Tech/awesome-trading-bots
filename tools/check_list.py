@@ -39,6 +39,8 @@ REQUIRED_SECTIONS = [
 ]
 
 LINK_RE = re.compile(r"\[[^\]]+\]\((https?://[^)\s]+)\)")
+# Images in either form: HTML ``src="..."`` or Markdown ``![alt](...)``.
+IMAGE_RE = re.compile(r'src="([^"]+)"|!\[[^\]]*\]\(([^)\s]+)')
 REPO_RE = re.compile(r"https?://github\.com/([^/)\s]+)/([^/)\s#]+)")
 
 
@@ -103,9 +105,14 @@ def validate(text: str) -> tuple[list[str], list[str], int, int]:
         errors.append("missing 'Built and maintained by' attribution line")
 
     # 3. Local images must exist.
-    for rel in re.findall(r'src="([^"]+\.png)"', text):
-        if not rel.startswith("http") and not (ROOT / rel).exists():
-            errors.append(f"referenced asset not found: {rel}")
+    for html_src, markdown_src in IMAGE_RE.findall(text):
+        src = html_src or markdown_src
+        if src.startswith(("http://", "https://", "//", "data:")):
+            continue
+        # GitHub resolves a leading "/" from the repo root and ignores "?raw=true".
+        path = re.split(r"[?#]", src, maxsplit=1)[0].lstrip("/")
+        if not (ROOT / path).is_file():
+            errors.append(f"referenced asset not found: {src}")
 
     # 4. Table-of-contents anchors must resolve to real headings.
     headings = {slugify(line) for line in text.splitlines() if line.startswith("## ")}

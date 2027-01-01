@@ -163,6 +163,35 @@ def test_validate_fails_on_missing_toc_anchor() -> None:
     assert any("table-of-contents anchor" in e for e in errors)
 
 
+@pytest.mark.parametrize(
+    "image",
+    [
+        '<img src="assets/missing.png" />',
+        '<img src="assets/missing.svg" />',
+        "![Screenshot](assets/missing.png)",
+        '![Screenshot](assets/missing.jpg "A title")',
+    ],
+)
+def test_validate_fails_on_missing_local_image(image: str) -> None:
+    text = README.read_text(encoding="utf-8")
+    errors, _info, _links, _repos = check_list.validate(f"{text}\n{image}\n")
+    assert any("referenced asset not found: assets/missing." in e for e in errors)
+
+
+@pytest.mark.parametrize(
+    "image",
+    [
+        "![Logo](assets/logo.png)",
+        "![Logo](/assets/logo.png?raw=true)",
+        "![Badge](https://img.shields.io/badge/a-b-green.svg)",
+    ],
+)
+def test_validate_accepts_existing_and_remote_images(image: str) -> None:
+    text = README.read_text(encoding="utf-8")
+    errors, _info, _links, _repos = check_list.validate(f"{text}\n{image}\n")
+    assert errors == []
+
+
 def test_validate_passes_on_real_readme() -> None:
     errors, _info, links, repos = check_list.validate(
         README.read_text(encoding="utf-8")
