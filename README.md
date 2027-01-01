@@ -156,6 +156,7 @@ Free, MIT-licensed, working bots built and maintained by [Viprasol Tech](https:/
 - [Manifold Markets](https://github.com/manifoldmarkets/manifold) — Open-source play-money prediction-market platform with a public API.
 - [py-clob-client](https://github.com/Polymarket/py-clob-client) — Official Python client for the Polymarket CLOB order book.
 - [kalshi-starter-code-python](https://github.com/Kalshi/kalshi-starter-code-python) — Official Kalshi API starter code for Python.
+- [Bot Core](https://github.com/JNabsRepo/botcore) — Rust tool that checks numbers you enter against a contract’s settlement rule.
 
 ## Backtesting & research frameworks
 
