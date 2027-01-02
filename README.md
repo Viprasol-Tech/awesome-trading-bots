@@ -119,6 +119,7 @@ Free, MIT-licensed, working bots built and maintained by [Viprasol Tech](https:/
 - [Gekko](https://github.com/askmike/gekko) — Beginner-friendly Bitcoin trading bot and backtester (archived, still instructive).
 - [Zenbot](https://github.com/DeviaVir/zenbot) — Command-line crypto trading bot with high-frequency support and genetic backtesting.
 - [Superalgos](https://github.com/Superalgos/Superalgos) — Visual, community-driven platform for designing and running crypto strategies.
+- [VaultEdge](https://github.com/BetaCrabBoom/crypto-trading-telegram-bot) — Open-source Telegram grid/DCA bot with flat 0.1% fee, non-custodial and multi-exchange.
 - [crypto-trading-bot (Haehnchen)](https://github.com/Haehnchen/crypto-trading-bot) — Node.js bot for Bitmex, Bitfinex, and Binance with strategy support.
 - [PyTrendFollow](https://github.com/chrism2671/PyTrendFollow) — Systematic trend-following for crypto and futures.
 
