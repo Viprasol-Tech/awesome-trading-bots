@@ -113,6 +113,7 @@ Free, MIT-licensed, working bots built and maintained by [Viprasol Tech](https:/
 
 - [Freqtrade](https://github.com/freqtrade/freqtrade) — Popular free crypto trading bot in Python with backtesting, hyperopt, ML, and Telegram control.
 - [Hummingbot](https://github.com/hummingbot/hummingbot) — Open-source market-making and arbitrage bot for CEX and DEX venues.
+- [Vesper by SypherScore](https://github.com/sdsaw3/vesper-by-sypherscore) — Non-custodial perp DEX market-making and delta-neutral bot suite with open weekly execution cost benchmarks and a read-only MCP server ([sypherscore.com](https://sypherscore.com/vesper)).
 - [Jesse](https://github.com/jesse-ai/jesse) — Advanced crypto trading framework focused on simplicity and accurate backtesting.
 - [OctoBot](https://github.com/Drakkar-Software/OctoBot) — Modular crypto trading bot with a web UI and strategy marketplace.
 - [Kelp](https://github.com/stellar/kelp) — Open-source trading and market-making bot (Stellar and others).
