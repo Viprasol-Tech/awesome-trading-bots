@@ -247,6 +247,7 @@ A quick orientation for the most popular general frameworks. Always verify curre
 - [Freqtrade docs](https://www.freqtrade.io/en/stable/) — One of the best-written practical guides to running a bot end to end.
 - [Kraken Spot API field notes](https://github.com/Jorg-AI-JorgAI/kraken-spot-api-field-notes) — Production notes on the Kraken Spot REST API (call counter, nonces, no bracket orders, pair naming) with a runnable signed-call example.
 - [Crypto.com Exchange API field notes](https://github.com/Jorg-AI-JorgAI/crypto-com-exchange-api-field-notes) — Production notes on the Crypto.com Exchange API v1 (Exchange vs App balances, notional market buys, IP whitelist) with a signing example.
+- [Hyperliquid API rate limits & request weights](https://hydromancer.xyz/blog/hyperliquid-rate-limits) — Production guide to Hyperliquid REST/WebSocket rate limits, IP vs address weights, batching, and handling 429s for live trading bots.
 
 ## Related awesome lists
 
